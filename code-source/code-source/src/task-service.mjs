@@ -4,14 +4,14 @@ function generateId() {
   return String(Date.now());
 }
 
-export function formatTask(task) {
-  return {
-    id: task.id,
-    title: task.title,
-    owner: task.owner,
-    done: task.done
-  };
-}
+export function formatTask(task) {  
+  return {    
+    id: task.id,  
+      title: task.title,  
+        owner: task.owner,  
+          done: task.done,  
+            tags: task.tags || []  }; 
+          }
 
 export function listTasks() {
   return tasks.map(formatTask);
@@ -23,19 +23,9 @@ export function getTaskById(id) {
 }
 
 export function createTask(payload) {
-  const title = String(payload.title || "").trim();
-  const owner = String(payload.owner || "Equipe").trim();
+ const tags = String(payload.tags || "")  .split(",")  .map((tag) => tag.trim())  .filter(Boolean);
 
-  if (title.length < 3) {
-    throw new Error("Le titre doit contenir au moins 3 caracteres.");
-  }
-
-  const task = {
-    id: generateId(),
-    title,
-    owner,
-    done: false
-  };
+  const task = {  id: generateId(),  title,  owner,  done: false,  tags };
 
   tasks.unshift(task);
   return formatTask(task);
