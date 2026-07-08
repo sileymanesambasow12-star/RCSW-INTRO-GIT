@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Todo Campus</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="intro">
+        <p class="eyebrow">Projet GitHub en equipe</p>
+        <h1>Todo Campus</h1>
+        <p>Une liste de taches partagee pour pratiquer branches, pull requests et conflits.</p>
+      </section>
+
+      <section class="panel">
+        <form id="task-form" class="task-form">
+          <label>
+            Tache
+            <input id="title-input" name="title" type="text" placeholder="Ex. Corriger la page d'accueil" required>
+          </label>
+          <label>
+            Responsable
+            <input id="owner-input" name="owner" type="text" placeholder="Ex. Backend">
+          </label>
+          <button type="submit">Ajouter</button>
+        </form>
+
+        <p id="message" class="message" role="status"></p>
+        <ul id="tasks-list" class="tasks-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "todo-campus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Petite application full stack pour pratiquer GitHub en equipe.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

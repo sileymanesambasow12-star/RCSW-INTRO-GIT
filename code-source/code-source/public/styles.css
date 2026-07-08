@@ -1,0 +1,145 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background: #eef2f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.app-shell {
+  width: min(920px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 8vw, 4rem);
+}
+
+.intro p:last-child {
+  max-width: 620px;
+  color: #52606d;
+  font-size: 1.1rem;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr 220px auto;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  color: #52606d;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+input {
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  color: #1f2933;
+  padding: 0.75rem;
+}
+
+.message {
+  min-height: 1.5rem;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.tasks-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.task strong,
+.task span {
+  display: block;
+}
+
+.task span {
+  color: #52606d;
+  margin-top: 0.25rem;
+}
+
+.task-done {
+  background: #f0fdf4;
+}
+
+.task-done strong {
+  text-decoration: line-through;
+}
+
+@media (max-width: 720px) {
+  .task-form,
+  .task {
+    grid-template-columns: 1fr;
+  }
+
+  .task {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
